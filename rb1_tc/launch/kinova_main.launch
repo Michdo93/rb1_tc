@@ -1,0 +1,7 @@
+<launch>
+  
+  <include file="$(find rb1_tc)/launch/kinova_world.launch"/>
+  <include file="$(find rb1_tc)/launch/kinova_spawn.launch"/>
+  <include file="$(find rb1_tc)/launch/kinova_start_control.launch"/>
+
+</launch>

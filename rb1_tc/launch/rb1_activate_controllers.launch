@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<launch>
+
+    <!-- rb1_control launch file -->
+    <!--<include file="$(find rb1_control)/launch/rb1_control.launch" />-->
+    <include file="$(find rb1_tc)/launch/rb1_control_trajectory.launch" />
+
+</launch>
