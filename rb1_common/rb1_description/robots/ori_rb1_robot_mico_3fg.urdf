@@ -143,9 +143,9 @@
   </link>
   <!-- Gazebo ros control plugins -->
   <gazebo>
-    <plugin filename="libgazebo_ros_control.so" name="ros_control">
+    <plugin filename="libgazebo_ros_control.so" name="gazebo_ros_control">
       <!-- robotNamespace>mico</robotNamespace -->
-      <robotNamespace>rb1</robotNamespace>
+      <robotNamespace>/rb1</robotNamespace>
       <robotParam>robot_description</robotParam>
       <controlPeriod>0.001</controlPeriod>
       <robotSimType>gazebo_ros_control/DefaultRobotHWSim</robotSimType>

@@ -1,7 +1,7 @@
 rb1:
-  joint_read_state_controller:
+  joint_state_controller:
     type: joint_state_controller/JointStateController 
-    publish_rate: 50.0
+    publish_rate: 50
 
 #rb1_base:
   joint_left_velocity_controller:
