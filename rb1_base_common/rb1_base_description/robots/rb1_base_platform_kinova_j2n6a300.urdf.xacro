@@ -29,7 +29,7 @@
     <xacro:include filename="$(find robotnik_sensors)/urdf/all_sensors.urdf.xacro"/>
 	
 	<!-- Import Jaco Arm -->	
-	<xacro:include filename="$(find kinova_description)/urdf/j2n6a300.xacro" />
+	<xacro:include filename="$(find kinova_description)/urdf/j2n6s300.xacro" />
   
   
 	<!-- ***************** -->
@@ -65,7 +65,7 @@
 	<xacro:rb1_base name="rb1_base" publish_bf="true" hq="${hq}" />
   
 	<!-- Gazebo ros control plugins -->
-	<xacro:ros_control/>
+	<!--xacro:ros_control/-->
 	
 	<!-- Gazebo skid steering plugins -->
 	<xacro:diff_drive/>

@@ -6,7 +6,7 @@
   <arg name="gui" default="true"/>
 
   <!-- rb1_control launch file -->
-  <include file="$(find rb1_control)/launch/rb1_control.launch" />
+  <include file="$(find rb1_control)/launch/rb1_control_test.launch" />
 
   <!-- rb1_base_joystick launch file -->
   <include file="$(find rb1_base_pad)/launch/rb1_base_pad.launch" />

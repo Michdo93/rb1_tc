@@ -10,7 +10,7 @@
 				<!-- for the gazebo plugin -->
 				<!--hardwareInterface>EffortJointInterface</hardwareInterface-->
 				<!-- for ros control controller -->
-				<hardwareInterface>VelocityJointInterface</hardwareInterface>
+				<hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
 			</joint>            
 			<actuator name="${name}_wheel_joint_motor">       
 				<mechanicalReduction>1</mechanicalReduction>

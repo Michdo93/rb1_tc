@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro"
+	xmlns:controller="http://playerstage.sourceforge.net/gazebo/xmlschema/#controller"
+                  xmlns:interface="http://playerstage.sourceforge.net/gazebo/xmlschema/#interface">
+
+  <!-- ros control plugin -->
+  <xacro:macro name="ros_control">
+    <gazebo>
+      <plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">
+         <robotNamespace>/rb1</robotNamespace>
+        <robotParam>robot_description</robotParam>
+        <controlPeriod>0.001</controlPeriod>
+	    <robotSimType>gazebo_ros_control/DefaultRobotHWSim</robotSimType>
+      </plugin>
+    </gazebo>
+    
+	<gazebo reference="mico_link_base">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+  
+	<gazebo reference="mico_link_1">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_2">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_3">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_4">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_5">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_hand">
+		<material>Gazebo/FlatBlack</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_finger_1">
+		<material>Gazebo/Grey</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_finger_2">
+		<material>Gazebo/Grey</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+	<gazebo reference="mico_link_finger_3">
+		<material>Gazebo/Grey</material>
+		<turnGravityOff>true</turnGravityOff>
+	</gazebo>
+
+	<gazebo>
+		<controller:gazebo_ros_controller_manager name="gazebo_ros_controller_manager" plugin="libgazebo_ros_controller_manager.so">
+            <alwaysOn>true</alwaysOn>
+            <updateRate>1000.0</updateRate>
+            <robotParam>robot_description</robotParam>
+            <robotNamespace>/rb1</robotNamespace>
+       </controller:gazebo_ros_controller_manager>
+    </gazebo>
+
+  </xacro:macro>
+	    
+</robot>

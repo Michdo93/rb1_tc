@@ -649,7 +649,8 @@ void PickPlace::evaluate_plan(moveit::planning_interface::MoveGroup &group)
     {
         // reset flag for replan
         count = 0;
-        result_ = false;        
+        //result_ = false;
+	moveit::planning_interface::MoveItErrorCode result_ = false;
 
         // try to find a success plan.
         double plan_time;
