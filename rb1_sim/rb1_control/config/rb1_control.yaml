@@ -31,6 +31,20 @@ rb1:
     joint: j2_head
     pid: {p: 100.0, i: 0.01, d: 50.0}
 
+  torso_controller:
+    type: effort_controllers/JointPositionController    
+    joint: torso_slider_joint
+    pid: {p: 1000.0, i: 350.0, d: 150.0, i_clamp: 300.0}
+
+  head_pan_controller:
+    type: effort_controllers/JointPositionController
+    joint: head_pan_joint
+    pid: {p: 100.0, i: 0.01, d: 50.0}
+
+  head_tilt_controller:
+    type: effort_controllers/JointPositionController
+    joint: head_tilt_joint
+    pid: {p: 100.0, i: 0.01, d: 50.0}
 #rb1_arm:
   # Mico Arm  
   j1_position_controller:
@@ -80,8 +94,8 @@ rb1:
     
   mobile_base_controller:
     type        : "diff_drive_controller/DiffDriveController"
-    left_wheel  : 'joint_left_wheel'
-    right_wheel : 'joint_right_wheel'
+    left_wheel  : 'left_wheel_joint'
+    right_wheel : 'right_wheel_joint'
     publish_rate: 50.0               # default: 50
     pose_covariance_diagonal : [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 1000.0]
     twist_covariance_diagonal: [0.001, 0.001, 1000000.0, 1000000.0, 1000000.0, 1000.0]

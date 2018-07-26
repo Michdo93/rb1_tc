@@ -150,7 +150,7 @@
     <transmission name="j1_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_1">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     
      <actuator name="j1_motor">
             <mechanicalReduction>${j1_mechanical_reduction}</mechanicalReduction>
@@ -205,7 +205,7 @@
     <transmission name="j2_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_2">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     
      <actuator name="j2_motor">
           <mechanicalReduction>${j2_mechanical_reduction}</mechanicalReduction>
@@ -260,7 +260,7 @@
     <transmission name="j3_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_3">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     		 
      <actuator name="j3_motor">
         <mechanicalReduction>${j3_mechanical_reduction}</mechanicalReduction>
@@ -316,7 +316,7 @@
     <transmission name="j4_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_4">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>          
      <actuator name="j4_motor">
         <mechanicalReduction>${j4_mechanical_reduction}</mechanicalReduction>
@@ -372,7 +372,7 @@
     <transmission name="j5_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_5">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     		 
      <actuator name="j5_motor">
         <mechanicalReduction>${j5_mechanical_reduction}</mechanicalReduction>
@@ -427,7 +427,7 @@
     <transmission name="j6_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_6">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     
      <actuator name="j6_motor">
         <mechanicalReduction>${j6_mechanical_reduction}</mechanicalReduction>
@@ -482,7 +482,7 @@
     <transmission name="jf1_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_finger_1">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     		 
      <actuator name="jf1_motor">
         <mechanicalReduction>${jf1_mechanical_reduction}</mechanicalReduction>
@@ -538,7 +538,7 @@
     <transmission name="jf2_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_finger_2">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     
      <actuator name="jf2_motor">	   
         <mechanicalReduction>${jf2_mechanical_reduction}</mechanicalReduction>
@@ -593,7 +593,7 @@
     <transmission name="jf3_trans">
 	 <type>transmission_interface/SimpleTransmission</type>
      <joint name="mico_joint_finger_3">
-        <hardwareInterface>EffortJointInterface</hardwareInterface>
+        <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
      </joint>     
      <actuator name="jf3_motor">
         <mechanicalReduction>${jf3_mechanical_reduction}</mechanicalReduction>

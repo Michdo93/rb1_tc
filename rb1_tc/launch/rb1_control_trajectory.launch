@@ -16,10 +16,14 @@
 
   <!-- load the controllers -->
   <node name="controller_spawner" pkg="controller_manager" type="spawner" respawn="false"
-    output="screen" ns="/rb1" args="joint_state_controller
-                     mobile_base_controller
-                     mico_arm_controller
-                      gripper_controller"/>
+    output="screen" ns="/rb1" args="
+                                joint_state_controller
+                                mobile_base_controller
+                                mico_arm_controller
+                                gripper_controller
+                                torso_controller
+                                head_pan_controller
+                                head_tilt_controller"/>
 
 <!-- 
                     joint_read_state_controller
@@ -37,10 +41,10 @@
                       joint_right_velocity_controller                      
 -->
     
-  <!--node pkg="twist_mux" type="twist_mux" name="twist_mux">
+  <node pkg="twist_mux" type="twist_mux" name="twist_mux">
     <rosparam command="load" file="$(find rb1_base_control)/config/twist_mux.yaml" />
     <remap from="cmd_vel_out" to="/rb1/cmd_vel"/>
-  </node-->
+  </node>
 
 
   <!-- once the joint_state is published, run the robot_state_publisher, the namespace has to be adapted --> 
