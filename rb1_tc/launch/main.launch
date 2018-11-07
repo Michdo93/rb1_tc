@@ -3,10 +3,10 @@
   <!-- Start Gazebo World -->
   <include file="$(find rb1_tc)/launch/rb1_world.launch" />
 
-<!-- Start Gazebo World -->
+<!-- Spawn RB1 robot -->
   <include file="$(find rb1_tc)/launch/rb1_spawn.launch" />
   
-  <!-- Start Gazebo World -->
+  <!-- Start RB1 controllers -->
   <include file="$(find rb1_tc)/launch/rb1_activate_controllers.launch" />
 
 </launch>

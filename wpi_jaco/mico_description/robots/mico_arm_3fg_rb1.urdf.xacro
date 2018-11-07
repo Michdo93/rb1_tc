@@ -27,6 +27,6 @@
 	<xacro:mico name="rb1" hq="${hq}" />
 
 	<!-- Gazebo ros control plugins -->
-	<!-- xacro:ros_control/ -->
+	<xacro:ros_control />
 
 </robot>
