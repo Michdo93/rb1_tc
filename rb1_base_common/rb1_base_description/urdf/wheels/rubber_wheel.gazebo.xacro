@@ -3,11 +3,12 @@
 
 	<xacro:macro name="rubber_wheel_gazebo" params="name">
 		<gazebo reference="${name}_wheel_link">
-			<mu1 value="5.0"/>
-			<mu2 value="0.5"/>
+			<mu1 value="10.0"/>
+			<mu2 value="10.5"/>
 			<kp value="10000000.0" />
-			<kd value="1.0" />
+			<kd value="10.0" />
 			<fdir1 value="1 0 0"/>
+			<maxVel>0.0</maxVel>
 			<material>Gazebo/Yellow</material>
 			<turnGravityOff>false</turnGravityOff>
 			<!--kp>500000.0</kp>
