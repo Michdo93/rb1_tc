@@ -183,7 +183,7 @@
        <origin xyz="0 0 0" rpy="0 0 0" />
        <xacro:if value="${hq}">
        <geometry>
-	     <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover_new.stl"/>
+	     <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover_new.dae"/>
        </geometry>
        </xacro:if>
        <xacro:unless value="${hq}">
