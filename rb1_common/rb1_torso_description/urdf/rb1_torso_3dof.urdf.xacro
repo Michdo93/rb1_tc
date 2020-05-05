@@ -183,12 +183,12 @@
        <origin xyz="0 0 0" rpy="0 0 0" />
        <xacro:if value="${hq}">
        <geometry>
-	     <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover.dae"/>
+	     <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover_new.stl"/>
        </geometry>
        </xacro:if>
        <xacro:unless value="${hq}">
        <geometry>
-       <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover.stl"/>
+       <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover_new.stl"/>
        </geometry>
        </xacro:unless>
        <material name="darkgrey">
@@ -198,7 +198,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_rear_cover_new.stl"/>
        </geometry>
     </collision>
   </link>
