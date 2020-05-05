@@ -52,7 +52,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_superior1.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_superior1.stl"/>
        </geometry>
     </collision>
   </link>
@@ -96,7 +96,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_guide.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_guide.stl"/>
        </geometry>
     </collision>
   </link>
@@ -141,7 +141,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_superior2.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/torsos/rb1v2_superior2.stl"/>
        </geometry>
     </collision>
   </link>
@@ -304,7 +304,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/heads/rb1v2_head2.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/heads/rb1v2_head2.stl"/>
        </geometry>
     </collision>
   </link>
