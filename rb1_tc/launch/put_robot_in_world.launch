@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="x" default="0.0" />
+  <arg name="y" default="0.0" />
+  <arg name="z" default="0.0" />
+  <arg name="roll" default="0.0"/>
+  <arg name="pitch" default="0.0"/>
+  <arg name="yaw" default="0.0"/>
+
+
+  <!-- Spawn RB1 robot -->
+
+  <include file="$(find rb1_tc)/launch/rb1_spawn.launch" >
+  <arg name="x" value="$(arg x)" />
+	<arg name="y" value="$(arg y)" />
+	<arg name="z" value="$(arg z)" />
+	<arg name="roll" value="$(arg roll)"/>
+	<arg name="pitch" value="$(arg pitch)"/>
+	<arg name="yaw" value="$(arg yaw)" />
+  </include>
+
+  <!-- Start RB1 controllers -->
+
+  <include file="$(find rb1_tc)/launch/rb1_activate_controllers.launch" />
+
+</launch>
