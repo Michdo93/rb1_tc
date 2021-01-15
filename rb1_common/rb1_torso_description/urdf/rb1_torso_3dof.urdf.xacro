@@ -246,7 +246,7 @@
     <collision>
        <origin xyz="0 0 0" rpy="0 0 0 " />
        <geometry>
-         <mesh filename="package://rb1_torso_description/meshes/heads/rb1v2_head1.dae"/>
+         <mesh filename="package://rb1_torso_description/meshes/heads/rb1v2_head1.stl"/>
        </geometry>
     </collision>
   </link>

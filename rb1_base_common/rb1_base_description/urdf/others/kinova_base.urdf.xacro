@@ -35,7 +35,7 @@
       <inertial>
         <mass value="${kinova_base_mass}" />
         <origin xyz="0 0 0" />
-        <cylinder_inertia  m="${kinova_base_mass}" r="${kinova_base_radius}" h="${kinova_base_height}" />
+        <xacro:cylinder_inertia  m="${kinova_base_mass}" r="${kinova_base_radius}" h="${kinova_base_height}" />
       </inertial>
     </link>
 
